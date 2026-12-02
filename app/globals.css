@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-blush text-ink antialiased; }
+  :focus-visible { outline: 2px solid #b0155a; outline-offset: 2px; }
+  button[aria-disabled="true"] { cursor: not-allowed; }
+}
